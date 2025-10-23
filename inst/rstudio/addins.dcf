@@ -1,0 +1,4 @@
+Name: RCDF Decryptor
+Description: Decrypt RCDF files with a graphical interface
+Binding: rcdfdecrypt
+Interactive: true
