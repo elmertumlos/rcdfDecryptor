@@ -21,7 +21,7 @@ You can install the development version of rcdfDecryptor from GitHub:
 
 ```r
 # install.packages("remotes")
-remotes::install_github("yourusername/rcdfDecryptor")
+remotes::install_github("elmertumlos/rcdfDecryptor")
 ```
 
 ## Dependencies
@@ -101,7 +101,7 @@ To contribute to this package:
 
 ```r
 # Clone the repository
-git clone https://github.com/yourusername/rcdfDecryptor.git
+git clone https://github.com/elmertumlos/rcdfDecryptor.git
 
 # Install development dependencies
 install.packages(c("devtools", "roxygen2", "testthat"))
@@ -126,11 +126,11 @@ MIT License - see [LICENSE](LICENSE) file for details
 ## Issues and Feature Requests
 
 Please report bugs and request features at:
-https://github.com/yourusername/rcdfDecryptor/issues
+https://github.com/elmertumlos/rcdfDecryptor/issues
 
 ## Author
 
-Your Name (your.email@example.com)
+Your Name (e.tumlos@psa.gov.ph)
 
 ## Acknowledgments
 
