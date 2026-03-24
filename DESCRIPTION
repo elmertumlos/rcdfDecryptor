@@ -1,0 +1,27 @@
+Package: rcdfDecryptor
+Title: RCDF Decryptor RStudio Addin
+Version: 0.2.0
+Authors@R: 
+    person("Elmer", "Tumlos", 
+           email = "e.tumlos@psa.gov.ph", 
+           role = c("aut", "cre"))
+Description: An RStudio addin that provides a graphical user interface for 
+    decrypting RCDF (encrypted R data format) files. The addin allows users 
+    to select encrypted files, provide decryption keys, and export data to 
+    various formats including Parquet, CSV, Excel, Stata, SPSS, and SQLite.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports:
+    shiny (>= 1.5.0),
+    miniUI (>= 0.1.1),
+    rstudioapi (>= 0.11)
+Suggests:
+    keyring,
+    askpass,
+    arrow,
+    writexl,
+    haven,
+    RSQLite,
+    rcdf
